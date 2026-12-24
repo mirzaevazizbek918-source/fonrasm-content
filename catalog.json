@@ -1,6 +1,11 @@
 {
   "items": [
+    {
+  "items": [
     {"id": "rasm1", "type": "image", "title": "Oq sochli qiz", "category": "Anime", "url": "rasm1.jpg", "new": true},
-    {"id": "video1", "type": "video", "title": "Jonli fon 1", "category": "Anime", "url": "video1.mp4", "thumb": "muqova1.jpg", "new": true}
+    {"id": "video1", "type": "video", "title": "Jonli fon 1", "category": "Anime", "url": "video1.mp4", "thumb": "muqova1.jpg", "new": true},
+    {"id": "img_3170", "type": "image", "title": "Neon Purple Challenger", "category": "Anime", "url": "IMG_3170.JPG", "new": true}
+  ]
+}
   ]
 }
